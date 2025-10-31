@@ -1,2 +1,2 @@
 # Welcome to the tabachka wiki!
-
+[test page 1](https://github.com/Ivyfri/tabachka/wiki/test-page-1)
