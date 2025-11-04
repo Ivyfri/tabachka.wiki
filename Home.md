@@ -1,4 +1,4 @@
-# Welcome to the "tabachka" wiki!
+# Welcome to the "Market-Tabak" wiki!
 
 [Documentation of testing performed](https://github.com/Ivyfri/tabachka/wiki/Documentation-of-testing-performed)
 
