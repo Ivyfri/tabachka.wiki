@@ -7,3 +7,5 @@
 [Documentation on choosing a design](https://github.com/Ivyfri/tabachka/wiki/Documentation-on-choosing-a-design)
 
 [Documentation about of system](https://github.com/Ivyfri/tabachka/wiki/Documentation-about-of-system)
+
+[Customer bonus system](https://github.com/Ivyfri/tabachka/wiki/Customer-bonus-system)
